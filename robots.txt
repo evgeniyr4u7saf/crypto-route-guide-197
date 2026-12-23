@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://evgeniyr4u7saf.github.io/crypto-route-guide-197/sitemap.xml
